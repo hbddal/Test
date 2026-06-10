@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevCore Documentation - Portal & Instructions</title>
+    <link rel="stylesheet" href="docs-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">📚 DevCore Docs</a>
+            <div class="nav-right">
+                <input type="text" id="searchInput" class="search-box" placeholder="Search docs...">
+                <a href="index.html" class="btn-back">← Back to Site</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="docs-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-content">
+                <h3>Documentation</h3>
+                <ul class="nav-tree">
+                    <li><a href="#getting-started" class="nav-link active">Getting Started</a></li>
+                    <li><a href="#installation" class="nav-link">Installation</a></li>
+                    <li><a href="#configuration" class="nav-link">Configuration</a></li>
+                    <li><a href="#api-reference" class="nav-link">API Reference</a></li>
+                    <li><a href="#tutorials" class="nav-link">Tutorials</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#support" class="nav-link">Support</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="docs-content">
+            <!-- Getting Started -->
+            <section id="getting-started" class="doc-section">
+                <div class="breadcrumb">
+                    <a href="#getting-started">Documentation</a> / Getting Started
+                </div>
+                <h1>Getting Started with DevCore</h1>
+                <p>Welcome to DevCore! This documentation will guide you through everything you need to know to get started with our platform.</p>
+                
+                <h2>What is DevCore?</h2>
+                <p>DevCore is a modern web development platform that helps you build stunning, responsive websites with ease. Whether you're a beginner or an experienced developer, DevCore provides the tools and resources you need to succeed.</p>
+
+                <h2>Key Features</h2>
+                <ul class="feature-list">
+                    <li>🎨 Beautiful, responsive design templates</li>
+                    <li>⚡ Lightning-fast performance optimization</li>
+                    <li>🔧 Easy-to-use configuration system</li>
+                    <li>📱 Mobile-first development approach</li>
+                    <li>🚀 Deployment-ready templates</li>
+                    <li>💬 24/7 community support</li>
+                </ul>
+
+                <h2>Quick Start</h2>
+                <p>Get up and running in 3 simple steps:</p>
+                <ol>
+                    <li><strong>Install DevCore</strong> - Follow our installation guide</li>
+                    <li><strong>Choose a Template</strong> - Select from our library of templates</li>
+                    <li><strong>Deploy</strong> - Push your site live with one click</li>
+                </ol>
+
+                <div class="info-box">
+                    <strong>💡 Tip:</strong> Start with our Getting Started tutorial for a hands-on introduction.
+                </div>
+            </section>
+
+            <!-- Installation -->
+            <section id="installation" class="doc-section">
+                <div class="breadcrumb">
+                    <a href="#getting-started">Documentation</a> / Installation
+                </div>
+                <h1>Installation Guide</h1>
+                <p>Learn how to install and set up DevCore for your project.</p>
+
+                <h2>Prerequisites</h2>
+                <ul>
+                    <li>Node.js 14.0 or higher</li>
+                    <li>npm or yarn package manager</li>
+                    <li>Git for version control</li>
+                    <li>A code editor (VS Code recommended)</li>
+                </ul>
+
+                <h2>Installation Steps</h2>
+                <h3>1. Clone the Repository</h3>
+                <div class="code-block">
+                    <pre><code>git clone https://github.com/hbddal/Test.git
+cd Test</code></pre>
+                </div>
+
+                <h3>2. Install Dependencies</h3>
+                <div class="code-block">
+                    <pre><code>npm install</code></pre>
+                </div>
+
+                <h3>3. Start Development Server</h3>
+                <div class="code-block">
+                    <pre><code>npm start</code></pre>
+                </div>
+
+                <h3>4. Open in Browser</h3>
+                <p>Navigate to <code>http://localhost:3000</code> to see your site.</p>
+
+                <div class="success-box">
+                    <strong>✅ Success!</strong> You're now ready to start developing with DevCore.
+                </div>
+            </section>
+
+            <!-- Configuration -->
+            <section id="configuration" class="doc-section">
+                <div class="breadcrumb">
+                    <a href="#getting-started">Documentation</a> / Configuration
+                </div>
+                <h1>Configuration</h1>
+                <p>Customize DevCore to match your project needs.</p>
+
+                <h2>Configuration File Structure</h2>
+                <p>DevCore uses a <code>devcore.config.js</code> file for configuration:</p>
+                <div class="code-block">
+                    <pre><code>module.exports = {
+  name: 'My Project',
+  description: 'My awesome project',
+  theme: {
+    primary: '#667eea',
+    secondary: '#764ba2',
+    dark: '#1a1a2e'
+  },
+  port: 3000,
+  publicPath: '/'
+};</code></pre>
+                </div>
+
+                <h2>Configuration Options</h2>
+                <table class="config-table">
+                    <tr>
+                        <th>Option</th>
+                        <th>Type</th>
+                        <th>Description</th>
+                    </tr>
+                    <tr>
+                        <td><code>name</code></td>
+                        <td>String</td>
+                        <td>Project name</td>
+                    </tr>
+                    <tr>
+                        <td><code>description</code></td>
+                        <td>String</td>
+                        <td>Project description for meta tags</td>
+                    </tr>
+                    <tr>
+                        <td><code>theme</code></td>
+                        <td>Object</td>
+                        <td>Color scheme configuration</td>
+                    </tr>
+                    <tr>
+                        <td><code>port</code></td>
+                        <td>Number</td>
+                        <td>Development server port (default: 3000)</td>
+                    </tr>
+                </table>
+            </section>
+
+            <!-- API Reference -->
+            <section id="api-reference" class="doc-section">
+                <div class="breadcrumb">
+                    <a href="#getting-started">Documentation</a> / API Reference
+                </div>
+                <h1>API Reference</h1>
+                <p>Complete reference for DevCore APIs.</p>
+
+                <h2>Core Functions</h2>
+
+                <h3>createPage()</h3>
+                <p>Creates a new page in your project.</p>
+                <div class="code-block">
+                    <pre><code>createPage({
+  name: 'About',
+  template: 'default',
+  path: '/about',
+  sections: []
+});</code></pre>
+                </div>
+                <p><strong>Parameters:</strong></p>
+                <ul>
+                    <li><code>name</code> (String): Page name</li>
+                    <li><code>template</code> (String): Template to use</li>
+                    <li><code>path</code> (String): URL path for the page</li>
+                    <li><code>sections</code> (Array): Page sections</li>
+                </ul>
+
+                <h3>addComponent()</h3>
+                <p>Adds a component to a page.</p>
+                <div class="code-block">
+                    <pre><code>addComponent('pageId', {
+  type: 'hero',
+  title: 'Welcome',
+  subtitle: 'Hello World'
+});</code></pre>
+                </div>
+
+                <h3>deploy()</h3>
+                <p>Deploys your project to the web.</p>
+                <div class="code-block">
+                    <pre><code>deploy({
+  provider: 'github-pages',
+  branch: 'main'
+});</code></pre>
+                </div>
+            </section>
+
+            <!-- Tutorials -->
+            <section id="tutorials" class="doc-section">
+                <div class="breadcrumb">
+                    <a href="#getting-started">Documentation</a> / Tutorials
+                </div>
+                <h1>Tutorials</h1>
+                <p>Step-by-step guides to help you master DevCore.</p>
+
+                <h2>Available Tutorials</h2>
+
+                <div class="tutorial-card">
+                    <h3>1. Build Your First Website</h3>
+                    <p>Learn how to create a professional website in 30 minutes.</p>
+                    <a href="#" class="btn-link">Start Tutorial →</a>
+                </div>
+
+                <div class="tutorial-card">
+                    <h3>2. Customize Your Theme</h3>
+                    <p>Master the theming system and create unique color schemes.</p>
+                    <a href="#" class="btn-link">Start Tutorial →</a>
+                </div>
+
+                <div class="tutorial-card">
+                    <h3>3. Advanced Components</h3>
+                    <p>Create custom components and extend DevCore's functionality.</p>
+                    <a href="#" class="btn-link">Start Tutorial →</a>
+                </div>
+
+                <div class="tutorial-card">
+                    <h3>4. Performance Optimization</h3>
+                    <p>Optimize your site for speed and SEO.</p>
+                    <a href="#" class="btn-link">Start Tutorial →</a>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section id="faq" class="doc-section">
+                <div class="breadcrumb">
+                    <a href="#getting-started">Documentation</a> / FAQ
+                </div>
+                <h1>Frequently Asked Questions</h1>
+
+                <div class="faq-item">
+                    <h3>Q: How do I upgrade DevCore?</h3>
+                    <p>A: Run <code>npm update devcore</code> to upgrade to the latest version. Check the changelog for breaking changes.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: Can I use DevCore with TypeScript?</h3>
+                    <p>A: Yes! DevCore has built-in TypeScript support. Rename your files to .ts/.tsx and start coding.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: What browsers does DevCore support?</h3>
+                    <p>A: DevCore supports all modern browsers including Chrome, Firefox, Safari, and Edge. IE 11 is not supported.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: How do I deploy my site?</h3>
+                    <p>A: DevCore supports deployment to GitHub Pages, Netlify, Vercel, and other platforms. See the deployment guide for details.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Q: Is DevCore free?</h3>
+                    <p>A: Yes! DevCore is completely free and open-source.</p>
+                </div>
+            </section>
+
+            <!-- Support -->
+            <section id="support" class="doc-section">
+                <div class="breadcrumb">
+                    <a href="#getting-started">Documentation</a> / Support
+                </div>
+                <h1>Support & Community</h1>
+                <p>Get help and connect with the DevCore community.</p>
+
+                <h2>How to Get Help</h2>
+
+                <div class="support-card">
+                    <h3>📧 Email Support</h3>
+                    <p>Contact us at: <a href="mailto:support@devcore.com">support@devcore.com</a></p>
+                </div>
+
+                <div class="support-card">
+                    <h3>💬 Community Forum</h3>
+                    <p>Join our community forum for discussions and peer support.</p>
+                    <a href="#" class="btn-link">Visit Forum →</a>
+                </div>
+
+                <div class="support-card">
+                    <h3>🐛 Report Issues</h3>
+                    <p>Found a bug? Report it on our GitHub repository.</p>
+                    <a href="https://github.com/hbddal/Test/issues" class="btn-link">Report Issue →</a>
+                </div>
+
+                <div class="support-card">
+                    <h3>📚 Additional Resources</h3>
+                    <p>Check out our blog, video tutorials, and webinars.</p>
+                    <a href="#" class="btn-link">Learn More →</a>
+                </div>
+
+                <div class="info-box">
+                    <strong>Response Times:</strong> We typically respond to support requests within 24 hours during business days.
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 DevCore Documentation. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#getting-started">Home</a>
+                <a href="index.html">Back to Site</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="docs-script.js"></script>
+</body>
+</html>
